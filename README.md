@@ -12,7 +12,7 @@ For Stage 3 of the HNG DevOps track, I successfully implemented a blue-green dep
 
 - An alert watcher service that monitors error rates and sends Slack alerts when thresholds are breached
 
-###✅ Key Achievements
+### Key Achievements
 
 - Verified that curl http://localhost:8080/version returns a successful response from the active app
 
